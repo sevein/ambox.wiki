@@ -6,5 +6,6 @@ Welcome to the ambox wiki!
 - [ ] Review privileges
 - [ ] Provide configuration layer: workers, processing configs, format policies...
 - [ ] Remote storage service
+- [ ] Enable virus scanning
 - [ ] Readiness, healthiness
 - [ ] Kubernetes operator

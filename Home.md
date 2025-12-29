@@ -2,7 +2,7 @@ Welcome to the ambox wiki!
 
 - [x] MySQL seed cache
 - [ ] Guideline for ensuring data persistence beyond container termination
-- [ ] Provide configuration layer: processing configs
+- [x] Provide configuration layer: processing configs
 - [ ] Provide configuration layer: processing workers
 - [ ] Provide configuration layer: storage destination
 - [ ] Provide configuration layer: format policies
